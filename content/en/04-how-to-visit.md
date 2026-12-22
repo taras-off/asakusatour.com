@@ -14,9 +14,11 @@ The approach to the Main Hall was laid out so that you pass one gate, then a str
 
 You can follow the sequence with a voice in your ear: our [Asakusa audio walk](#audio) covers it in 32 stops, offline, for €9.99. What follows is the practical side.
 
+This page is for a first visit without a guide. Asakusa rewards one: in a few hundred metres you get a working temple, a street of snacks and an old theatre quarter. You will get an order that saves you walking back, plans for one, three and eight hours, the few things worth knowing before you stand in front of the altar, and what other travellers say about the queues. Read it once at breakfast. After that you can put the phone away for most of the morning.
+
 ---
 
-## The best order
+## How to visit Asakusa: the best order
 
 1. **The terrace.** Take the lift to the free 8th-floor terrace of the Information Center. It opens at 9:00. You see the gate, the street and the temple in one line, and on the other side the Skytree.
 2. **Kaminarimon.** Look at the front, then at the carved dragon under the lantern.
@@ -38,6 +40,14 @@ You can follow the sequence with a voice in your ear: our [Asakusa audio walk](#
 | **8 hours** | The same until lunch → Kappabashi kitchen street → Skytree → Senso-ji lit up → dinner on Hoppy Street |
 
 These times are for the whole district. The audio guide itself is about 1.5 hours of recordings. Sunset decides when to go up the Skytree and when to return to the temple: before 17:00 in winter, around 19:00 in summer.
+
+The main points on a real map, in Google Maps:
+
+- [One hour, on foot](https://www.google.com/maps/dir/?api=1&origin=Kaminarimon+Gate+Tokyo&destination=Asakusa+Shrine+Tokyo&waypoints=Nakamise+Shopping+Street+Tokyo%7CSensoji+Temple+Tokyo&travelmode=walking)
+- [Three to four hours, on foot](https://www.google.com/maps/dir/?api=1&origin=Asakusa+Culture+Tourist+Information+Center&destination=Sumida+Park+Asakusa+Tokyo&waypoints=Sensoji+Temple+Tokyo%7CAsakusa+Shrine+Tokyo%7CHoppy+Street+Asakusa&travelmode=walking)
+- [The second half of the full day: Kappabashi and the Skytree](https://www.google.com/maps/dir/?api=1&origin=Hoppy+Street+Asakusa&destination=Tokyo+Skytree&waypoints=Kappabashi+Dougu+Street+Tokyo&travelmode=walking)
+
+They show the public landmarks, not the 32 stops of the audio walk.
 
 ---
 
@@ -71,6 +81,14 @@ What travellers say about the famous names:
 
 Carry cash, because several of the popular stalls take nothing else.
 
+| You want | Try | Good to know |
+|---|---|---|
+| **Something sweet and warm** | Melon pan, freshly grilled dumplings | There is no melon in melon pan. The name is usually explained by the look of the crust |
+| **Something to take home** | Ningyo-yaki, small cakes with bean paste | Packed ones keep for weeks. Ask the seller for the date |
+| **Something filling** | Menchi-katsu, monjayaki | Allow time for monjayaki, because you cook it yourself |
+| **Something cold** | Matcha gelato | One shop sells it in seven strengths. A visitor who tried it recommends level 3, in a cup: the cone drips |
+| **To sit down** | A sweet shop with tea, a Hoppy Street bar | Bars often expect one drink and one dish per person |
+
 ---
 
 ## How to spend less time in queues
@@ -94,6 +112,29 @@ Carry cash, because several of the popular stalls take nothing else.
 
 ---
 
+## What to do in Asakusa when it rains
+
+A wet day is no reason to stay away: the lit gates shine on wet stone, and there is a roof within a few minutes of every sight.
+
+| Shelter | What it is | Check |
+|---|---|---|
+| **Shin-Nakamise** | A covered arcade, 380 metres long, crossing Nakamise | Shops keep their own hours |
+| **The Main Hall** | The painted ceiling, the altar, the services | Until 17:00 |
+| **Edo Taito Traditional Crafts Center** | About 250 pieces of local craft on two floors, free | 10:00–18:00, closed on the second and fourth Tuesday |
+| **The underground arcade** | A 1950s passage by the Ginza Line with tiny bars | Easy to miss if you don't come from the Ginza Line |
+| **Asakusa Yokocho** | A food hall upstairs in the building with Uniqlo | Go for lunch or in the evening |
+
+---
+
+## Where to go next
+
+- **Still morning?** Walk ten minutes west to Kappabashi, unless it is Sunday.
+- **Early afternoon and clear?** Cross the river to the Skytree. The 20 minutes on foot are part of the pleasure.
+- **Tired feet?** Take a water bus from the pier by Azumabashi bridge.
+- **Evening?** Stay. Sit on Hoppy Street until dark, then walk back through the lit gate.
+
+---
+
 ## Practical tips
 
 - **Put your bag in a locker** at the station.
@@ -101,6 +142,10 @@ Carry cash, because several of the popular stalls take nothing else.
 - **Expect a small table charge** (*otoshi*, often around ¥400) in izakaya bars. It comes with a snack and is normal.
 - **Visit twice.** If your hotel is nearby, see the temple by day and again after dark.
 - **In summer, rest indoors at 13:00.** A cold tea in an old sweet shop does more for you than another gate.
+- **Use the toilets at the Information Center.** You pass it before you reach the crowd.
+- **Walk on, then look back.** Two of the best details here, the sandals and the dragon, are behind you or above you.
+- **Eat sweet first, fried last.** Fried food fills you up, and there is a lot of street left.
+- **Do Denboin Street before evening.** The antique and second-hand kimono shops there close earlier than the bars.
 
 ---
 
@@ -108,8 +153,10 @@ Carry cash, because several of the popular stalls take nothing else.
 
 - **Stopping in the middle of Nakamise for a photo.** Step to the side, because the street keeps moving.
 - **Turning back at the Main Hall.** The old entertainment quarter and the river are behind it.
-- **Clapping at the temple.**
+- **Clapping at the temple.** It is the shrine next door that expects it.
 - **Eating too much on the approach.** Save the fried food for the way back.
+- **Giving it 45 minutes between two other districts.** You will see the queue for the photo and not much else.
+- **Wearing a rental kimono for the full-day plan.** Do the temple in it, return it, then go on.
 
 ---
 
@@ -132,6 +179,14 @@ Mostly. The area is flat and the Main Hall has a lift. Midday crowds are the mai
 
 **How do I visit without a guide?**
 Follow the order above. For the stories at each place, use our offline [audio guide](#audio).
+
+---
+
+## Leave room for a wrong turn
+
+Now you know how to visit Asakusa without losing an hour to the queue. The rest is better unplanned. Turn into a lane because something smells good. Follow the sound of a drum. The district is small, and the pagoda tells you where you are.
+
+Pick your hour next: the [best time to visit](/best-time-to-visit-asakusa/) differs for photos, food and quiet. And when you want to know why a Buddhist gate is guarded by the wind, or who the three men in the shrine were, press play on the [audio walk](#audio) and let it talk while you look.
 
 ---
 

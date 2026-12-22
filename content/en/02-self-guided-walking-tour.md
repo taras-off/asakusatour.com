@@ -14,6 +14,8 @@ Asakusa has signs, but they tell you what a thing is called. They rarely explain
 
 That is what the [Asakusa audio walk](#audio) is for. You open it at the start, follow the offline map and play each story when you reach the spot. You decide how long you stay, where you eat and whether you come at 7:00 or after dark.
 
+This page is for you if you like to walk alone but don't like walking past things you don't understand. It explains what you get for €9.99, how the app behaves on the street, when to set off and who would be happier with a live guide. Nothing about the walk is timed. If a shop window holds you for twenty minutes, the next story waits.
+
 ---
 
 ## What the audio walk is
@@ -96,6 +98,42 @@ If you want to ask questions as you go, or have someone order food for you, take
 
 ---
 
+## Audio walk, guidebook or map app?
+
+| | Audio walk | Guidebook | Map app |
+|---|---|---|---|
+| **Your eyes** | On the street | On the page | On the screen |
+| **Finds the next place for you** | Yes, on the offline map | You look it up | Yes, if you know what to search for |
+| **Tells you why** | Yes | In a paragraph or two | Rarely |
+| **Works without data** | Yes, once downloaded | Yes | Only with an offline area saved |
+| **Restaurants and opening hours** | Not its job | Goes out of date | Good at this |
+
+They work well together. Use the map app to find lunch and to check whether a shop is open. Use the walk for everything you came to look at.
+
+---
+
+## What if it rains, or you run short of time?
+
+**In rain,** the first part still works. You can wait out a shower under Kaminarimon or Hozomon, and inside the Main Hall. Shin-Nakamise, the arcade that crosses Nakamise, is roofed except where it meets other streets, so it is the place for a break. Keep the riverside for when the sky clears: you have a year.
+
+**With one hour,** play the stories from the first gate to the Main Hall and stop there. Hear the back streets another evening, or on the train back. The recordings play anywhere, not only on the spot.
+
+**With children,** take the walk in two halves and put a snack or Hanayashiki in between.
+
+---
+
+## A checklist for the evening before
+
+| Do this at the hotel | Why |
+|---|---|
+| Activate the purchase and download the tour | The activation needs internet, the walk doesn't |
+| Check that the language is the one you want | The order form asks for it separately |
+| Play the first story for ten seconds | You find out now, not at the gate, that the headphones are flat |
+| Set aside coins, including a few of ¥100 | The fortune boxes give no change |
+| Look up the time of sunset | It decides whether you see the lights and the open hall on one visit |
+
+---
+
 ## Practical tips
 
 - **Bring headphones.** One earbud is enough. Keep the other ear for the street.
@@ -103,6 +141,10 @@ If you want to ask questions as you go, or have someone order food for you, take
 - **Carry coins.** You will want them for the offering, the fortune and the snacks.
 - **Visit the Main Hall before it closes at 17:00** if you want to go inside.
 - **Keep the river for the end.** There are benches, and the Skytree lights up after sunset.
+- **Start on the terrace if it is after 9:00.** It is free, in the same building as the first stop, and it shows you where you are going.
+- **Step out of the stream before you press play.** On Nakamise the side alleys are the place to stand and listen.
+- **Turn the volume down inside the Main Hall.** People are praying a few steps away.
+- **Take a cold drink in summer.** There is little shade between the second gate and the hall.
 
 ---
 
@@ -111,6 +153,8 @@ If you want to ask questions as you go, or have someone order food for you, take
 - **Downloading in the street.** Do it on Wi-Fi beforehand.
 - **Skipping the second half.** The temple is famous, but the streets behind it are where you will be glad of an explanation.
 - **Treating 1.5 hours as the length of the visit.** It is the audio.
+- **Starting at 16:30 and expecting to go inside.** The Main Hall closes at 17:00, so go there first and walk back.
+- **Leaving English selected in the order form** when you wanted another language. If it has happened, write to support@touringbee.com.
 
 ---
 
@@ -139,6 +183,14 @@ Yes. The grounds are open all night and lit until about 23:00. The Main Hall clo
 
 **Can I split it over two days?**
 Yes. You have a year of access and start each story yourself.
+
+---
+
+## Before you press play
+
+An Asakusa self-guided walking tour asks for very little: a charged phone, one earbud and comfortable shoes. The rest is on the street already. The gods have been standing in the gate all this time. You will simply know who they are.
+
+If you are still choosing your hour, read about the [quiet times and the seasons](/best-time-to-visit-asakusa/). If you know it, take the [audio walk](#audio), download it tonight and meet the first story opposite the red lantern.
 
 ---
 

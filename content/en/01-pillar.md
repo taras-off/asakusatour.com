@@ -17,6 +17,8 @@ Straight to the practical part: [Main Hall hours and entry](/senso-ji-temple-tic
 
 You can walk the district with the stories in your ears. Our [Asakusa self-guided audio walk](#audio) starts opposite the Kaminarimon gate and ends on the bank of the Sumida: 32 stops, an offline GPS map and about an hour and a half of audio that you play at your own pace.
 
+This Asakusa guide is for people who plan their own trips, above all for a first visit. It tells you what is free, which hour to pick, how people behave at the temple and what to skip when time is short. Prices and hours come from official sites. The remarks about queues and crowds come from travellers who have been, and we say so when they do.
+
 ---
 
 ## Asakusa at a glance
@@ -101,6 +103,21 @@ Our [audio guide](#audio) adds the stories: what the lantern says, why the statu
 
 The most rewarding plan splits the visit in two. Come in the morning for the temple and the food, go somewhere else, and return after dark. The gates, the pagoda and the hall are lit until about 23:00, and the painted shutters of Nakamise are visible only when the shops are closed.
 
+| You are | Give it | Put first |
+|---|---|---|
+| **In Tokyo for two days** | A morning | The terrace at 9:00, then the temple |
+| **Travelling with small children** | Half a day | Hanayashiki at opening, the temple afterwards |
+| **Here for the food** | 11:00 to 15:00 | A slow lunch, the temple last |
+| **A photographer** | Two short visits | About 7:00, then after sunset |
+| **Coming in the rain** | 2–3 hours | The covered arcade and the inside of the Main Hall |
+
+### Where to go next
+
+- **Kappabashi**, about ten minutes west: knives, bowls and wax food. Many shops close on Sundays and public holidays.
+- **Tokyo Skytree**, about 20 minutes on foot across the river.
+- **Ueno**, five minutes by Ginza Line, for the museums and the park.
+- **Nikko**, about two hours by direct limited express from the Tobu station in Asakusa. That is a day of its own.
+
 ---
 
 ## When to visit
@@ -110,6 +127,16 @@ The most rewarding plan splits the visit in two. Come in the morning for the tem
 Do not assume the evening is empty. One regular visitor was surprised by how many people were still praying at 21:30 on a summer weekday, because the day had been too hot to come.
 
 For the seasons: late March and early April bring cherry blossom to Sumida Park, November and early December bring clear skies, and July and August are hot and humid. The big dates are New Year (on 1–3 January the Main Hall stays open later and the approach is controlled), Sanja Matsuri on 14–16 May 2027, the lantern-plant market on 9–10 July and the battledore fair on 17–19 December. Details are on our page about the [best time to visit Asakusa](/best-time-to-visit-asakusa/).
+
+### What is closed at which hour
+
+| Arriving | You will find closed |
+|---|---|
+| **Before 9:00** | The free terrace, almost all the shops and the food stalls |
+| **After 16:30** | The goshuin counter at Yogodo |
+| **After 17:00** | The Main Hall |
+| **After 19:00** | Most of Nakamise |
+| **After 22:00** | The terrace |
 
 ---
 
@@ -121,6 +148,7 @@ For the seasons: late March and early April bring cherry blossom to Sumida Park,
 - **A small bag for rubbish.** Street bins are rare. Hand wrappers back at the stall where you bought the food.
 - **Photos.** Fine outside. Inside the Main Hall, follow the signs and the staff.
 - **Luggage.** Use the station lockers. A suitcase on Nakamise is hard work for everyone.
+- **An umbrella, on wet days.** Nakamise is narrow and open umbrellas make it narrower. Shin-Nakamise, the arcade that crosses it, has a roof.
 
 ---
 
@@ -174,6 +202,9 @@ The trade-off is distance. Shibuya and Shinjuku are more than half an hour away,
 - **Eat beside the stall.** Walking with food is frowned on here, and most stalls have a corner for standing.
 - **Don't clap in the temple.** Senso-ji is Buddhist: bow and press your palms together. You clap at Asakusa Shrine next door.
 - **A bad fortune is normal.** Tie the paper to the rack and leave it there.
+- **Look at both sides of your fortune slip.** Visitors miss half of what it says.
+- **Keep the souvenirs for the end.** Whatever you buy at the first gate, you carry all day.
+- **Check the queue, then the map.** Some well-known bakeries have a second shop a few streets away with nobody in it.
 
 ---
 
@@ -184,6 +215,7 @@ The trade-off is distance. Shibuya and Shinjuku are more than half an hour away,
 - **Leaving after the Main Hall.** The shrine, Yogodo and Hoppy Street are all within ten minutes.
 - **Queueing an hour for a famous snack.** Several bloggers did, and said they would not do it again. The next stall is usually good too.
 - **Leaving the Main Hall for the evening.** On ordinary days it closes at 17:00.
+- **Counting on Kappabashi on a Sunday.** Many of the kitchen shops are shut.
 
 ---
 
@@ -209,6 +241,14 @@ Yes. It is compact, flat and well signposted in English. Our self-guided audio w
 
 **Is there an audio guide for Asakusa and Senso-ji?**
 Yes. Ours has 32 stops from the Tourist Information Center to the Sumida riverside, about 1.5 hours of audio and an offline GPS map. It costs €9.99 and works on iOS and Android. The 1.5 hours are the length of the audio, not the time you need for the whole district.
+
+---
+
+## Start with one early morning
+
+If this Asakusa guide leaves you with one plan, let it be this one: set the alarm once. Be at the lantern while the shutters are down, look for the dragon underneath, and walk up a street that will be packed four hours later. Then have breakfast and come back for the food.
+
+Next, choose your hour on our page about the [best time to visit](/best-time-to-visit-asakusa/), or open the [route and the temple etiquette](/how-to-visit-asakusa/). And if you catch yourself asking why there is a shrine to raccoon dogs in a quarter full of theatres, that is the kind of question the [audio walk](#audio) was made for.
 
 ---
 

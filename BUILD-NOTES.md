@@ -24,3 +24,10 @@
 - Yearly re-check: New Year closing times (03 tickets, 07 best time), festival dates, fares, SGG days.
 - Order form: Bókun preselects English (product default rate) and has no URL parameter for it. Every non-English version needs `pc_hint`, `buy_toast` and `close` in ui_i18n.py.
 - Kept on purpose: the product card right after the intro and on the first screens of the home page (network rule).
+
+## Expansion to the Master Editorial Brief, 22 Dec 2026 (EN + RU)
+- Every article: 120+ word intro, 3+ tables, 8+ tips, 5+ mistakes, conclusion before "Continue exploring", key in one H2 and in the conclusion. New H2s go after the last PLACE index, so photos stay where they were.
+- Legend of the statue (05): senso-ji.jp/about and its chronology. Taken from the temple's site, not from the guide script.
+- Edo Taito Traditional Crafts Center: free, 10:00-18:00, closed 2nd/4th Tue (gotokyo, rurubu). Asahi Sky Room: 22F, 10:00-22:00, no reservations, draught beer about 800 yen (Hot Pepper, asakusakanko). Shin-Nakamise: roofed, 380 m. SPACIA X No.1 leaves Asakusa 7:50, about 1 h 50 min to Nikko (tobu.co.jp).
+- Tori-no-ichi 2027 (2, 14, 26 Nov) is computed from the 12-day cycle, not from the shrine: confirm in autumn 2027. Sunset table: astral, Tokyo, 15th of each month.
+- Maps in 04 are Google Maps directions between public landmarks, not the guide route.

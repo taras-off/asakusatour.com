@@ -14,9 +14,11 @@ The temple never closes its grounds, so you can choose your hour, which is rare 
 
 Our [Asakusa audio guide](#audio) has no start time, so it works at any of them.
 
+The same street is a different place three times a day. This page is for anyone who can still choose: the hour, the day or the month. It describes what each part of the day is like, when the lights come on, what is shut at which time and which festivals fall in 2027. Travellers who have been there supplied the remarks about crowds. The dates come from the temple, the shrine and the organisers. If your dates are fixed, go straight to the sections on midday and on summer: even the hard hours have a way through.
+
 ---
 
-## Hour by hour
+## The best time to visit Asakusa, hour by hour
 
 | Time | What it is like | Good for |
 |---|---|---|
@@ -64,6 +66,7 @@ If you are coming for a festival, the logic is reversed: check the date and the 
 | **14–16 May** | Sanja Matsuri | Portable shrines through the streets, huge crowds. The grand parade is on 14 May, about a hundred neighbourhood shrines on the 15th, the three main ones on the 16th. [Programme](https://asakusajinja.jp/sanjamatsuri/schedule/) |
 | **9–10 July** | Hozuki-ichi | A market of orange lantern plants. By temple tradition, a visit on 10 July counts as 46,000 days of worship |
 | **Late July** | Sumida River fireworks | Usually the last Saturday of the month. Check the 2027 date with the [organiser](https://www.sumidagawa-hanabi.com/) |
+| **2, 14 and 26 November** | Tori-no-ichi | A night-and-day market of lucky rakes at Otori Shrine, north of the temple. We worked out the 2027 dates from the calendar of rooster days, so confirm them with the shrine |
 | **3 November** | White Heron Dance | Dancers in heron costumes. Also on the second Sunday of April and at Sanja Matsuri, on 14 May |
 | **17–19 December** | Hagoita-ichi | A fair of decorated wooden battledores by the pagoda |
 
@@ -94,11 +97,59 @@ Midday can still be a pleasure if you come at it from another side.
 
 ---
 
+## When do the lights come on?
+
+The buildings are lit from sunset, and in winter that is before the Main Hall closes. These are the sunset times in Tokyo in the middle of each month.
+
+| Month | Sunset | Lights and open hall on one visit? |
+|---|---|---|
+| **January** | 16:49 | Yes, briefly |
+| **February** | 17:21 | No |
+| **March** | 17:47 | No |
+| **April** | 18:13 | No |
+| **May** | 18:38 | No |
+| **June, July** | 18:57 | No |
+| **August** | 18:30 | No |
+| **September** | 17:48 | No |
+| **October** | 17:05 | Just misses |
+| **November** | 16:34 | Yes |
+| **December** | 16:28 | Yes, about half an hour |
+
+So in November and December one late afternoon gives you both. In summer you need to come twice, or choose.
+
+---
+
+## Is Asakusa worth it in the rain?
+
+Yes, with a different plan. Go into the Main Hall first. Then use Shin-Nakamise, the covered arcade that crosses Nakamise, and have lunch somewhere you can sit. The free crafts centre near Hanayashiki is open from 10:00 to 18:00, except on the second and fourth Tuesday of the month. Come back outside when it stops: the red of the gates on wet stone is worth waiting for.
+
+What rain spoils is the river, the terrace and street food. Leave those for another day, or for the end.
+
+---
+
+## Which season for which trip?
+
+| You want | Come in | Be ready for |
+|---|---|---|
+| **Blossom** | Late March to early April | Crowds by the river, and dates that shift each year |
+| **Clear skies and views** | December to February | Cold mornings |
+| **Quiet weeks** | Mid-January to February | Early sunset |
+| **Festivals** | May, July, November | Full hotels and closed streets |
+| **Autumn colour** | Late November to December | It comes late here, and the exact week varies |
+
+---
+
 ## Practical tips
 
 - **Split the visit in two if you can.** Mornings are calmer, and evenings have the lights.
 - **Check the sunset time.** In December it is before 17:00, so the lights are on while the hall is still open.
 - **Stay in the area** if early mornings matter to you.
+- **At a festival, agree on a meeting point.** Phones may not help you in the crowd.
+- **For Tori-no-ichi, go in the morning.** A visitor who came at 9:00 on a weekend found the stalls open and the queues still short.
+- **In winter, dress for standing.** You spend more time still than walking.
+- **On 18 March, 18 October or 3 November,** check the hour of the dance before you set out. It is performed, and then it is over.
+- **If you stay for the night, check your last train.** The hour before midnight is one of the calmest here.
+- **For the terrace, take the first lift at 9:00** or come after dark.
 
 ---
 
@@ -107,6 +158,8 @@ Midday can still be a pleasure if you come at it from another side.
 - **Coming at 12:00 on a Sunday** and deciding you don't like Asakusa.
 - **Planning a relaxed day during Golden Week.**
 - **Missing the evening** because the Main Hall closes at 17:00.
+- **Coming at 7:00 with an empty stomach.** The food stalls open hours later.
+- **Expecting blossom on a fixed date.** Check the forecast in mid-March.
 
 ---
 
@@ -126,6 +179,14 @@ On 14–16 May, Friday to Sunday. The dates and the programme are already on [As
 
 **Is Asakusa busy on Mondays?**
 Less than at weekends. Senso-ji is open every day.
+
+---
+
+## Set two alarms
+
+The best time to visit Asakusa is really two times. Come once when the street is still shuttered, and once when the lanterns are lit. Between them lies an ordinary Tokyo day with its queues and its lunch.
+
+Decide what to do with each visit on our page about [how to visit Asakusa](/how-to-visit-asakusa/). And because no group sets off at 7:00 or at 21:00, take the [audio walk](#audio) with you. It is awake whenever you are.
 
 ---
 

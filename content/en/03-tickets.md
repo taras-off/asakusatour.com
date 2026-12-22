@@ -14,9 +14,11 @@ If a website offers you a "Senso-ji entry ticket", look closely at what it sells
 
 Around the temple, though, a few things do cost money. The temple comes first below, then the optional extras.
 
+Few sights this famous can be visited at 6:00 in the morning without a ticket or a plan, and that is reason enough to come. This page is for anyone who wants the hours and the prices in one place before leaving the hotel. You will find out when each part of the temple closes, which small things cost money, what the neighbours charge and whether the Skytree is worth booking. We took the figures from the official sites in December 2026 and give the links, so you can check them again on the day.
+
 ---
 
-## Opening hours
+## Senso-ji Temple opening hours
 
 | Place | Hours | Closed |
 |---|---|---|
@@ -116,12 +118,62 @@ Going up in clear weather matters more than going up high. If the forecast is gr
 
 ---
 
+## What is closed, and when
+
+| When | What you can't do |
+|---|---|
+| **After 16:30** | Get a goshuin stamp |
+| **After 17:00** | Enter the Main Hall |
+| **After 18:00–19:00** | Shop on Nakamise |
+| **After 22:00** | Go up to the free terrace |
+| **Second and fourth Tuesday of the month** | Visit the free Edo Taito Traditional Crafts Center (the next day if Tuesday is a holiday) |
+| **Sundays and public holidays** | See Kappabashi in full: many kitchen shops are shut |
+| **Maintenance days** | Visit the terrace or Hanayashiki. Both publish their dates |
+
+If you have a free day on a Monday, use it here. The temple has no weekly closing day.
+
+---
+
+## How much to budget
+
+These sums use the prices above: online prices for the Skytree, ordinary days for Hanayashiki.
+
+| Visit | One adult | Two adults and a child of 8 |
+|---|---|---|
+| **Temple, shrine, terrace, one fortune each** | ¥100 | ¥300 |
+| **The same, plus Skytree 350 m** | from ¥1,900 | from ¥4,800 |
+| **The same, plus entry to Hanayashiki without rides** | ¥1,700 | ¥4,300 |
+| **The same, plus a Hanayashiki day pass** | ¥4,700 | ¥12,900 |
+
+Food comes on top. Snacks cost a few hundred yen each, and it is the fifth one that adds up.
+
+---
+
+## Three places to see it from above
+
+| | Tourist Information Center | Asahi Sky Room | Tokyo Skytree |
+|---|---|---|---|
+| **Height** | 8th floor | 22nd floor | 350 or 450 m |
+| **Price** | Free | The price of a drink. A draught beer is about ¥800 | From ¥1,800 online |
+| **Hours** | 9:00–22:00 | 10:00–22:00, last drinks about 21:30 | Usually 10:00–22:00 |
+| **You see** | Gate, street and temple in one line | The river, the Skytree and the roofs of Asakusa | The whole city |
+| **Booking** | None | Not possible | Sensible for sunset |
+
+The Sky Room is a small bar in the Asahi building across the bridge. It closes over New Year, on the last Sunday of January and on the day of the river fireworks. The view depends on the seat you get.
+
+---
+
 ## Practical tips
 
 - **Go inside the hall before 17:00**, then come back outside for the lights.
 - **Look up in the Main Hall.** The ceiling carries a painted dragon with heavenly figures on either side.
 - **Carry cash.** Coins for the temple, notes for the stalls.
 - **Get your goshuin before 16:30.** That is earlier than the Main Hall closes.
+- **Take your shoes off for the tatami area.** Shoes without laces save time.
+- **Wait for a service if you can.** They are held daily at opening time, at 10:00 and at 14:00, and anyone may stand and listen.
+- **Carry a goshuin book or buy one there.** The stamp is a page of calligraphy and belongs in a book, not on a loose sheet.
+- **In rain, start inside.** The hall is the largest dry space in the grounds.
+- **Read both sides of the fortune slip.** One visitor found her result on the back.
 
 ---
 
@@ -130,6 +182,8 @@ Going up in clear weather matters more than going up high. If the forecast is gr
 - **Arriving at 17:30 for the Main Hall.** The grounds are open, but the hall is not.
 - **Planning a visit to the Denboin garden.** Old guidebooks mention it, but it is normally closed.
 - **Buying a "ticket" for a free temple.** Read what is included.
+- **Going up the Skytree in cloud.** From the deck you see white. Look at the sky first and buy online that morning.
+- **Holding up a ¥5,000 note at the fortune drawers.** They take coins, and there is no cashier.
 
 ---
 
@@ -157,6 +211,14 @@ No. You see it from the outside.
 Senso-ji is a Buddhist temple. Asakusa Shrine next door is Shinto and honours the three men who founded the temple. Both are free.
 
 *Prices and hours checked in December 2026 on the official websites of Senso-ji, Hanayashiki, Tokyo Skytree and the Tokyo tourist information service.*
+
+---
+
+## With the money you save
+
+Few famous sights ask so little of you. Senso-ji Temple opening hours are generous, the door is free, and the best light comes after the hall has closed. So spend the money on something you will remember, a bowl from Kappabashi or a drink above the river, and give the temple your time instead.
+
+To plan the visit itself, go on to the [route and temple etiquette](/how-to-visit-asakusa/). If you would like someone to explain what you are looking at, the [audio guide](#audio) costs less than a day pass to the roller coasters and works at any hour.
 
 ---
 

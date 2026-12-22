@@ -14,9 +14,11 @@ Asakusa was one end of Tokyo's first subway line, opened in 1927, and the Ginza 
 
 Before you leave the hotel, load our [Asakusa audio guide](#audio) on Wi-Fi. The first stop is one minute from the station.
 
+Few old quarters in Tokyo are this easy to reach: two airports, direct trains, no change. This page is for the moment after passport control, and for the morning you set out from a hotel across town. It covers the direct trains from both airports, the lines from central Tokyo, the four stations that share one name, and what to do with a suitcase. While checking the fares we found an old price still online on an official page, so we show the current ones with the date of our check.
+
 ---
 
-## From the airports
+## How to get to Asakusa from the airports
 
 | From | Train | Time | Fare |
 |---|---|---|---|
@@ -88,11 +90,62 @@ From any station, walk to the **Tourist Information Center** opposite Kaminarimo
 
 ---
 
+## From the exit to the lantern
+
+- **Ginza Line, exit 1.** You come up on Kaminarimon-dori. The gate is a couple of minutes along the same street.
+- **Toei Asakusa Line, exit A4.** Walk towards the wooden tower of the Information Center. The gate is opposite.
+- **Tobu Skytree Line.** You leave through the Matsuya department store building by the bridge. Keep the river behind you.
+- **Tsukuba Express.** You arrive on the west side. Walk east and you reach Hanayashiki and the temple first, and Kaminarimon last. If you want the classic approach, go round to the gate before you start.
+
+---
+
+## If you arrive very early or very late
+
+| You arrive | What is open | What to do |
+|---|---|---|
+| **Before 9:00** | The grounds and the Main Hall | Leave the bags at the hotel and see the temple empty |
+| **9:00–15:00** | Everything | Bags first. Rooms are usually ready from mid-afternoon |
+| **After 17:00** | The grounds, bars, restaurants | Check in, eat on Hoppy Street, see the lights |
+| **After about 22:00** | The grounds, some bars | See the lights before about 23:00, or leave it for the morning |
+
+Direct trains from the airports become rare late in the evening. If your flight lands at night, check the last connection before you fly, and keep a taxi or an airport hotel in mind.
+
+---
+
+## Where to go from Asakusa
+
+| To | How | Time |
+|---|---|---|
+| **Tokyo Skytree** | On foot across the river, or one stop on the Tobu line | 20 minutes or 3 |
+| **Kappabashi** | On foot, or from Tawaramachi, one stop on the Ginza Line | About 10 minutes on foot |
+| **Ueno: museums and park** | Ginza Line | About 5 minutes |
+| **Odaiba** | Water bus from the Asakusa pier | Check the timetable |
+| **Nikko: shrines and mountains** | Direct limited express from the Tobu station | About 1 hour 50 minutes |
+
+For Nikko you need two tickets: the basic fare and a separate limited-express ticket with a seat. An IC card alone does not cover it. The first SPACIA X of the day leaves Asakusa at 7:50, so staying nearby pays off. [Tobu's timetable](https://www.tobu.co.jp/spaciax/en/guide/) has the rest.
+
+---
+
+## Before you leave the airport
+
+- Buy or top up an IC card. It works on every line on this page except as a limited-express ticket.
+- Take a screenshot of the hotel's address in Japanese.
+- Check the final destination of the train on the board, not only its colour.
+- Note the name of your line, not just "Asakusa".
+- Put a warm layer or an umbrella on top of the suitcase, not at the bottom.
+
+---
+
 ## Practical tips
 
 - **From Narita with heavy bags,** the direct train is easier than a faster one with a change.
 - **Avoid 7:30–9:00 on weekdays** on the central lines if you can.
 - **Last trains** leave around midnight. Check yours if you stay for the evening lights.
+- **At Narita, compare arrival times, not speeds.** A direct train that leaves in five minutes beats a fast one in forty.
+- **Follow the exit number from the platform.** Once you are on the street, the wrong exit costs you a crossing or two.
+- **With a pushchair, choose the exit first.** A2b on the Toei line and exit 1 on the Ginza Line have lifts.
+- **Send large suitcases ahead.** Most hotels can arrange delivery to your next hotel or the airport. Ask a day before.
+- **On a festival day, get off one stop early.** Tawaramachi on the Ginza Line is about ten minutes from the temple.
 
 ---
 
@@ -100,7 +153,9 @@ From any station, walk to the **Tourist Information Center** opposite Kaminarimo
 
 - **Meeting "at Asakusa Station".** Four stations, a dozen exits.
 - **Taking any Keisei train from Narita.** The slower main-line trains don't all run through to Asakusa.
-- **Driving during Sanja Matsuri.**
+- **Driving during Sanja Matsuri.** Streets around the temple close.
+- **Counting on the Tourist Information Center for your bags.** It stopped storing them in March 2026.
+- **Buying a subway pass for the airport trip.** It is not valid on the Keisei and Keikyu sections.
 
 ---
 
@@ -122,6 +177,14 @@ Yes, in about 30 minutes, and Kappabashi is on the way. The Ginza Line takes fiv
 No. The nearest public car park is underground at Kaminarimon.
 
 *Fares and routes checked in December 2026 using route planners and the websites of Keisei, Tokyo Cruise and Taito City. Times are approximate, and fares change.*
+
+---
+
+## The last five minutes
+
+Working out how to get to Asakusa is the dull part, and now it is behind you. The good part starts at the top of the stairs. There is a street, a red lantern at the end of it, and nothing to queue for.
+
+See [what to look at first](/things-to-see-in-asakusa/) while you are on the train. And if you load the [audio walk](#audio) before you land in the crowd, the first story is one minute from the station.
 
 ---
 
