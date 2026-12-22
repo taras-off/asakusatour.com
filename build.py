@@ -37,9 +37,9 @@ KYOTO = {'en': 'https://touringbee.com/product/fushimi-inari-shrine-walking-tour
 OSAKA = {'en': 'https://touringbee.com/product/osaka-city-walking-tour/',
          'fr': 'https://touringbee.com/fr/product/visite-a-pied-de-la-ville-d-osaka/',
          'ru': 'https://touringbee.com/ru/product/peshehodnaya-ekskursiya-po-osake/'}
-GYG_SKY = 'https://www.getyourguide.com/tokyo-skytree-l4086/?partner_id=0M4BUCG&amp;utm_medium=travel_agent'
-GYG_TOKYO = 'https://www.getyourguide.com/tokyo-l193/?partner_id=0M4BUCG&amp;utm_medium=travel_agent'
-BKG_HOTELS = 'https://www.booking.com/searchresults.html?ss=Asakusa+Tokyo&amp;aid=1437498&amp;label=asakusatour'
+GYG_SKY = 'https://www.getyourguide.com/en-gb/tokyo-skytree-l4086/?partner_id=0M4BUCG&amp;utm_medium=travel_agent'
+GYG_TOKYO = 'https://www.getyourguide.com/en-gb/tokyo-l193/local-food-tours-tc532/?partner_id=0M4BUCG&amp;utm_medium=travel_agent'
+BKG_HOTELS = 'https://www.booking.com/searchresults.en-gb.html?ss=Asakusa+Tokyo&amp;aid=1437498&amp;label=asakusatour'
 
 # ---------------------------------------------------------------- UI strings
 T = {
@@ -48,43 +48,44 @@ T = {
    listen='Listen to a preview', home='Home', byline='By Eugene, TouringBee · Updated December 2026',
    toc='On this page', skip='Skip to content', faq='FAQ', sticky_title='Asakusa audio guide', sticky_sub='· 32 stops · offline · 6 languages',
    card_h='Walking Asakusa on your own?',
-   card_p='Our self-guided audio walk starts opposite the Kaminarimon gate and ends on the Sumida riverside: 32 stops through Nakamise, Senso-ji, Asakusa Shrine, Hoppy Street and the old theatre quarter, with GPS and about 1.5 hours of stories you start yourself. Map, GPS and audio work offline once downloaded. The route is outdoors and needs no ticket.',
+   card_p='Our self-guided audio walk starts opposite the Kaminarimon gate and ends on the Sumida riverside: 32 stops through Nakamise, Senso-ji, Asakusa Shrine, Hoppy Street and the old theatre quarter, with GPS and about 1.5 hours of stories you start yourself. Map, GPS and audio work offline once downloaded. The walk needs no admission ticket.',
    card_meta='€9.99 · 32 stops · ~1.5 h of audio · EN, FR, DE, IT, RU, KO',
    explore='Explore', project='A TouringBee project', cookies='Cookie settings', legal='Legal', contact='Contact', languages='Languages', privacy='Privacy Policy',
    terms='Terms of Use', disclosure='Affiliate Disclosure', all_tours='All TouringBee tours', app='The audio guide',
    footer_note='This website is independent and is not affiliated with Senso-ji Temple, Asakusa Shrine, Asakusa Hanayashiki, Tokyo Skytree or Taito City.',
    aff_line='Some links on this page are affiliate links: if you book through them we may earn a commission at no extra cost to you. Our own audio guides are sold directly.',
-   guides_title='Asakusa and Senso-ji guides', guides_h1='All Asakusa guides', guides_desc='Every guide on this site: Senso-ji opening hours and tickets, quiet hours, temple etiquette, street food, what to see and how to get here from the airports.',
+   guides_title='Asakusa and Senso-ji guides', guides_h1='All Asakusa guides', guides_desc='Plan your visit to Asakusa with guides to the sights, temple etiquette, Senso-ji opening hours, quiet times and trains from the airports.',
    nf_title='Page not found', nf_p='This page does not exist. Start from the complete guide:',
-   pc_rating='★ 4.6 · TouringBee app rating', pc_users='TouringBee app · iOS & Android', pc_title='Asakusa & Senso-ji Self-Guided Audio Tour', pc_badge='Instant access',
+   pc_rating='★ 4.6 · TouringBee app rating', pc_users='iOS & Android', pc_title='Asakusa & Senso-ji Self-Guided Audio Tour', pc_badge='Access in 3–5 minutes',
    pc_price='€9.99', pc_access='· 1 year access, no subscription',
    pc_f=['Works offline once downloaded on Wi-Fi', 'Offline GPS map — you start each story yourself at the spot',
          '32 stops, from Kaminarimon to the Sumida River', '6 languages: EN, FR, DE, IT, RU, KO', 'Works on iOS & Android',
          'About 1.5 hours of audio — the visit itself takes longer'],
-   pc_buy='Buy the Audio Guide', pc_demo='Listen to Demo', pc_alt='Two visitors in summer kimono walking up Nakamise street in Asakusa',
+   pc_hint='The checkout asks for a date and a language. The date is only for the form: you can listen on any day for a year.',
+   pc_buy='Buy the Audio Guide', pc_demo='Listen to a sample', pc_alt='Two visitors in summer kimono walking up Nakamise street in Asakusa',
    chips=['GPS map', '100% offline', '6 languages', '32 stops · ~1.5 h audio', 'iOS & Android'],
-   h_rating='★ 4.6 TouringBee app rating · self-guided audio walk', h_sub='Free entry, opening hours and the quiet hours, plus a self-paced audio walk from the Thunder Gate to the Sumida River.',
-   h_inside="See What's Inside", h_buy='Buy the Audio Guide — €9.99', ad='partner', h_preview='Listen to Preview',
-   pv_h='Hear the guide before you go', pv_p='About a minute from the introduction, in the same voice that walks you from the Thunder Gate to the river.',
+   h_rating='★ 4.6 TouringBee app rating · self-guided audio walk', h_sub='Entry is free, the Main Hall opens 6:00–17:00, and the district takes 3–4 hours. Hear its stories on a self-paced audio walk from the Thunder Gate to the Sumida River.',
+   h_inside="See What's Inside", h_buy='Buy the Audio Guide — €9.99', ad='partner', h_preview='Listen to a sample',
+   pv_h='Hear the guide before you go', pv_p='About a minute from the introduction, by the same narrator who guides you from the Thunder Gate to the river.',
    in_h='What Is This Tour?', in_p='A self-guided audio tour you play on your phone as you walk. An offline GPS map shows where you are, and you start each story yourself when you reach the spot, so you look at the temple and not at a screen. Buy once, use offline, keep it for a year.',
-   d_h="Stories You'll Hear on the Walk", d_p='A few of the places on the route. Tap a card to read more about the place; the full route opens in the audio guide as you walk.',
+   d_h="A Few Places on the Walk", d_p='Tap a card to read more about the place. The full route and the longer stories are in the audio guide.',
    d=[('kaminarimon-card.webp','Kaminarimon','A gate that was missing for 95 years, and the aching joints that brought it back.'),
       ('nakamise-card.webp','Nakamise','A shopping street that began as payment for sweeping the temple grounds.'),
       ('main-hall-card.webp','The Main Hall','A temple built for a statue that nobody is allowed to see.'),
       ('omikuji-card.webp','The fortune drawers','What to do when the drawer says "bad luck", as it often does here.'),
       ('hoppy-street-card.webp','Hoppy Street','The old entertainment quarter, where the evening starts at lunchtime.'),
       ('sumida-card.webp','The Sumida riverside','The river where two fishermen started it all, and where the walk ends.')],
-   how_h='How the Audio Tour Works', how=[('Buy the guide','One payment, instant access. No subscription.'),('Download the app','Get the TouringBee app on iOS or Android and download the tour on Wi-Fi.'),('Start at Kaminarimon','Open the guide at the Tourist Information Center opposite the gate, follow the offline map and start each story yourself.'),('Pause & resume','Go at your own pace, stop for lunch or a temple stamp, and pick up where you left off.')],
+   how_h='How the Audio Tour Works', how=[('Buy the guide','One payment, no subscription. The checkout asks for a date and a language: the date is only for the form, and you can listen on any day for a year.'),('Download the app','The activation email arrives in 3–5 minutes. Get TouringBee from the <a href="https://apps.apple.com/app/id1415705651" target="_blank" rel="noopener">App Store</a> or <a href="https://play.google.com/store/apps/details?id=com.ae.touringbee" target="_blank" rel="noopener">Google Play</a> and download the tour on Wi-Fi.'),('Start at Kaminarimon','Open the guide at the Tourist Information Center opposite the gate, follow the offline map and start each story yourself.'),('Pause & resume','Go at your own pace, stop for lunch or a temple stamp, and come back to the walk when you like.')],
    how_btn='Get the Audio Guide',
    pa_h='Book Tickets & Extras', pa_p='',
-   pa=[('GetYourGuide','Tokyo Skytree tickets','Observation decks at 350 and 450 m, about 20 minutes on foot from Senso-ji · book sunset ahead',GYG_SKY,'skytree-card.webp','See tickets →'),
-       ('GetYourGuide','Food tours and workshops in Tokyo','Let somebody else order: tastings, tea ceremonies and craft workshops for another part of the day',GYG_TOKYO,'hanayashiki-street-card.webp','See experiences →'),
+   pa=[('GetYourGuide','Tokyo Skytree tickets','Observation decks at 350 and 450 m, about 20 minutes on foot from Senso-ji · book a sunset slot in advance',GYG_SKY,'skytree-card.webp','See tickets →'),
+       ('GetYourGuide','Food tours in Tokyo','Let somebody else order: tastings, sake bars and sushi-making classes for another part of the day. Check that the route covers Asakusa',GYG_TOKYO,'hanayashiki-street-card.webp','See food tours →'),
        ('Booking.com','Hotels in Asakusa','Sleep a few streets from the temple and see it before breakfast',BKG_HOTELS,'info-center-card.webp','See hotels →')],
-   mt_h='Going on to Kyoto or Osaka?', mt=[('Kyoto: Fushimi Inari','The shrine of ten thousand gates, walked at your own pace with the stories of foxes, donors and rice.',KYOTO['en'],'kyoto-tb-800.webp','Kyoto audio guide — €9.99'),
-                                           ('Osaka','A walk through Japan\'s loudest, hungriest city, from the old streets to the neon.',OSAKA['en'],'osaka-tb-800.webp','Osaka audio guide — €9.99')],
+   mt_h='Going on to Kyoto or Osaka?', mt=[('Kyoto: Fushimi Inari','Explore the shrine of ten thousand gates at your own pace, with stories about foxes, donors and rice.',KYOTO['en'],'kyoto-tb-800.webp','Kyoto audio guide — €9.99'),
+                                           ('Osaka','A walk through Osaka, from its old streets to its neon-lit districts.',OSAKA['en'],'osaka-tb-800.webp','Osaka audio guide — €9.99')],
    mt_p='Same app, same format: an offline GPS map and a story at each stop.', mt_meta='Self-guided audio walk · GPS · offline',
-   au_h='About the Author', au_p=['This guide is written by <strong>Eugene</strong>, founder of TouringBee and of the travel network paris10.travel. TouringBee has made self-guided audio tours since 2019, the Asakusa walk among them.','Prices and opening hours are checked against the official websites of Senso-ji, Hanayashiki, Tokyo Skytree and the railways, with the date of the check. Notes on queues, crowds and food come from travellers who filmed or described their own visits, and we say so where it matters.'],
-   fi_h='Walk Asakusa With the Stories in Your Ears', fi_p='Come early, start under the big red lantern and finish by the river where the whole story began.', fi_btn='Get the Audio Tour — €9.99',
+   au_h='About the Author', au_p=['This guide is written by <strong>Eugene</strong>, founder of TouringBee and of the travel network paris10.travel. TouringBee has made self-guided audio tours since 2019, including this walk through Asakusa.','Prices and opening hours are checked against the official websites of Senso-ji, Hanayashiki, Tokyo Skytree and the railways, with the date of the check. Notes on queues, crowds and food come from travellers who filmed or described their own visits, and we say so where it matters.'],
+   fi_h='Walk Asakusa With the Stories in Your Ears', fi_p='Come early, start at the Tourist Information Center opposite Kaminarimon and finish by the river where the whole story began.', fi_btn='Get the Audio Tour — €9.99',
  ),
 }
 
@@ -107,7 +108,7 @@ ALT = {
         'pagodasky': 'The five-storied pagoda of Senso-ji beside the red Hozomon gate under a blue sky',
         'kimono': 'Two visitors in summer kimono walking up crowded Nakamise street in Asakusa',
         'roofs': 'Nakamise street from above, two rows of green roofs with the crowd between them',
-        'center': 'The stacked wooden Asakusa Culture Tourist Information Center designed by Kengo Kuma',
+        'center': 'The Asakusa Culture Tourist Information Center, designed by Kengo Kuma, with its stacked wooden roofs',
         'kaminari': 'Kaminarimon gate with its big red lantern, seen across the pedestrian crossing',
         'nakamise': 'The crowd on Nakamise street, with the Hozomon gate at the end',
         'hozomon': 'The two-storey Hozomon gate of Senso-ji on a quiet morning',
@@ -281,8 +282,19 @@ def product_block(lang, uid='pc'):
 <div class="pc-price">{t["pc_price"]} <small>{t["pc_access"]}</small></div>
 <ul class="features">{feats}</ul>
 <div class="pc-btns">{bokun(lang, "btn bokunButton", t["pc_buy"])}<button type="button" class="btn outline" onclick="var a=document.getElementById('{uid}-audio');a.paused?a.play():a.pause();">{t["pc_demo"]}</button></div>
+<p class="small pc-hint">{t["pc_hint"]}</p>
 <audio id="{uid}-audio" preload="none" src="/audio/{SKU}_{lang}_intro.mp3"></audio>
 </div></div>
+''' + buy_toast(lang)
+
+def buy_toast(lang):
+    """Bókun always preselects English in the order form and has no URL parameter for it (checked 22 Dec 2026),
+    so on the other language versions a note stays above the open order window."""
+    msg = T[lang].get('buy_toast')
+    if not msg: return ''
+    return f'''<div class="buytoast" id="buytoast" role="status" hidden><span>{msg}</span><button type="button" aria-label="{T[lang]["close"]}">×</button></div>
+<script>(function(){{var t=document.getElementById('buytoast'),h;function off(){{t.hidden=true;clearTimeout(h)}}t.querySelector('button').onclick=off;
+document.addEventListener('click',function(e){{var a=e.target.closest&&e.target.closest('a.bokunButton');if(!a)return;document.body.appendChild(t);t.hidden=false;clearTimeout(h);h=setTimeout(off,60000)}},true)}})();</script>
 '''
 
 def product_card(lang):
@@ -527,7 +539,7 @@ def build_lang(lang, arts, menu):
 '''
         write(path_for(lang, slug), out)
     # guides index
-    items = ''.join(f'<li><a href="{path_for(lang, s)}">{html.escape(l)}</a></li>' for s, l in menu)
+    items = ''.join(f'<li><a href="{path_for(lang, s)}">{html.escape(l)}</a><div class="small">{html.escape(GUIDE_NOTE.get(lang, {}).get(s, ""))}</div></li>' for s, l in menu)
     ld = json.dumps({"@context": "https://schema.org", "@type": "CollectionPage", "name": t['guides_h1'], "url": BASE + path_for(lang, 'guides'), "inLanguage": lang}, ensure_ascii=False)
     out = head(lang, 'guides', t['guides_title'] + ' | TouringBee', t['guides_desc'], ld, LANGS, 'website')
     out += header(lang, 'guides', menu) + f'''<main id="main"><div class="arthero"><div class="wrap"><h1>{t["guides_h1"]}</h1><p>{t["guides_desc"]}</p></div></div>
@@ -546,6 +558,7 @@ def legal_pages():
             lp = {l: ('' if l == 'en' else '/' + l) + '/' + fn[:-5] for l in LANGS}
             out = f'''<!DOCTYPE html><html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{html.escape(page["title"])} | {SITE_NAME}</title><meta name="description" content="{html.escape(page["title"])}"><link rel="canonical" href="{url}">
+{"".join(f'<link rel="alternate" hreflang="{l}" href="{BASE}{p}">' for l, p in lp.items())}<link rel="alternate" hreflang="x-default" href="{BASE}{lp["en"]}">
 <link rel="icon" href="/favicon.ico" sizes="any"><style>{CSS}</style></head><body><script>try{{localStorage.setItem('_zaraz___zarazConsentLanguage','"{lang}"')}}catch(e){{}}</script>
 {header(lang, "", MENU[lang], lp)}<main id="main"><div class="arthero"><div class="wrap"><h1>{html.escape(page["title"])}</h1></div></div><div class="wrap prose">{page["html"]}</div></main>{footer(lang)}</body></html>'''
             write(f'{pre}/{fn}', out)
@@ -554,15 +567,22 @@ MENU = {}
 MENU_LABEL = {
  'en': {'asakusa-self-guided-walking-tour': 'Self-guided walking tour', 'senso-ji-temple-tickets-opening-hours': 'Senso-ji tickets & hours',
         'how-to-visit-asakusa': 'How to visit', 'things-to-see-in-asakusa': 'What to see',
-        'asakusa-guided-vs-self-guided-tour': 'Guided vs self-guided', 'best-time-to-visit-asakusa': 'Best time to visit',
+        'asakusa-guided-vs-self-guided-tour': 'Guided or self-guided', 'best-time-to-visit-asakusa': 'Best time to visit',
         'how-to-get-to-asakusa': 'How to get there'},
 }
 
 MENU_LABEL.update(MENU_EXTRA)
+_GK = ['asakusa-self-guided-walking-tour', 'senso-ji-temple-tickets-opening-hours', 'how-to-visit-asakusa', 'things-to-see-in-asakusa', 'asakusa-guided-vs-self-guided-tour', 'best-time-to-visit-asakusa', 'how-to-get-to-asakusa']
+GUIDE_NOTE = {
+ 'en': dict(zip(_GK, ['What is inside, how to start and what you pay for', 'Main Hall hours, New Year closing times and prices nearby', 'The order of the walk, plans for 1, 3 and 8 hours, temple etiquette', '14 places and the details that are easy to miss', 'Live tour, audio guide or neither: how to choose', 'Quiet hours, seasons and the 2027 festivals', 'Trains from Narita and Haneda, and the right station exit'])),
+ 'ru': dict(zip(_GK, ['Что внутри, как начать и за что вы платите', 'Часы главного зала, расписание на Новый год и цены рядом', 'Порядок прогулки, планы на 1, 3 и 8 часов, храмовый этикет', '14 мест и детали, которые легко пропустить', 'Живой гид, аудиогид или совсем без гида: как выбрать', 'Тихие часы, сезоны и фестивали 2027 года', 'Поезда из Нариты и Ханэды и нужный выход со станции'])),
+}
 
 def localize_ota(url, lang):
     """Point partner links at the reader's language version."""
-    if lang == 'en': return url
+    if lang == 'en':
+        url = re.sub(r'(https://www\.getyourguide\.com/)(?![a-z]{2}-[a-z]{2}/)', r'\g<1>en-gb/', url)
+        return re.sub(r'(https://www\.booking\.com/[^?"]*?)(?:\.[a-z-]{2,5})?\.html', r'\1.en-gb.html', url)
     url = re.sub(r'(https://www\.getyourguide\.com/)(?![a-z]{2}-[a-z]{2}/)', rf'\g<1>{"ko-kr" if lang == "ko" else lang + "-" + lang}/', url)
     url = re.sub(r'(https://www\.tiqets\.com/)en/', rf'\g<1>{lang}/', url)
     url = re.sub(r'(https://www\.booking\.com/[^?"]*?)(?:\.[a-z]{2})?\.html', rf'\1.{lang}.html', url)
