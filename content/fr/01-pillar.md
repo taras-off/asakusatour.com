@@ -67,7 +67,7 @@ Voici les principaux lieux, dans l’ordre où vous les croisez depuis la statio
 | **Hoppy Street** | Des bars ouverts sur la rue et du bœuf mijoté | Promenade gratuite |
 | **Berges de la Sumida** | La vue sur la Skytree et la flamme dorée | Gratuit |
 
-Vous n’avez qu’une heure ? Allez de Kaminarimon au hall principal et sortez par le sanctuaire d’Asakusa. Vous manquerez seulement les rues de derrière. C’est dommage : c’est l’ancien quartier des plaisirs, avec ses théâtres, ses bars et ses boutiques qui ne vendent qu’une seule chose.
+Vous n’avez qu’une heure ? Allez de Kaminarimon au hall principal et sortez par le sanctuaire d’Asakusa. Vous manquerez les rues de derrière, et c’est dommage : c’est l’ancien quartier des plaisirs, avec ses théâtres, ses bars et ses boutiques qui ne vendent qu’une seule chose.
 
 ---
 
@@ -99,7 +99,7 @@ Notre [audioguide](#audio), lui, ajoute les histoires : ce que dit la lanterne,
 | **Classique** | 3 à 4 heures | Aussi le sanctuaire, Yogodo, les petites rues, un déjeuner et la rivière |
 | **Journée entière** | 7 à 8 heures | Aussi Kappabashi, la Skytree au coucher du soleil et Hoppy Street le soir |
 
-Le plan qui rapporte le plus coupe la visite en deux. Venez le matin pour le temple et la cuisine de rue, partez ailleurs, puis revenez à la nuit tombée. Les portes, la pagode et le hall sont éclairés jusque vers 23 h. Quant aux rideaux peints de Nakamise, vous ne les verrez que boutiques fermées.
+Le meilleur plan coupe la visite en deux. Venez le matin pour le temple et la cuisine de rue, partez ailleurs, puis revenez à la nuit tombée. Les portes, la pagode et le hall sont éclairés jusque vers 23 h. Quant aux rideaux peints de Nakamise, vous ne les verrez que boutiques fermées.
 
 | Votre cas | Prévoyez | Commencez par |
 |---|---|---|

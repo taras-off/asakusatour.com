@@ -61,7 +61,7 @@ Ci sono anche passeggiate con volontari, in inglese. Il Tokyo SGG Club parte dal
 
 Si può. I cartelli sono chiari, e con le nostre pagine [Come visitare](/how-to-visit-asakusa/) e [Cosa vedere](/things-to-see-in-asakusa/) ti orienti.
 
-Quello che sul posto ti mancherà è il perché. Senza, il padiglione principale è un grande edificio rosso. Con, è la casa di una statua che, secondo la tradizione del tempio, è nascosta dal 645.
+Quello che sul posto ti mancherà è il perché. Se non lo sai, il padiglione principale è un grande edificio rosso. Se lo sai, è la casa di una statua che, secondo la tradizione del tempio, è nascosta dal 645.
 
 ---
 

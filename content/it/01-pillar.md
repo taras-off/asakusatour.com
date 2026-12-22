@@ -99,7 +99,7 @@ La nostra [audioguida](#audio) aggiunge le storie: cosa dice la lanterna, perch�
 | **Classica** | 3–4 ore | Anche il santuario, Yogodo, le vie sul retro, il pranzo e il fiume |
 | **Giornata intera** | 7–8 ore | Anche Kappabashi, la Skytree al tramonto e Hoppy Street la sera |
 
-Il piano che rende di più divide la visita in due. Vieni la mattina per il tempio e il cibo, vai altrove e torna con il buio. Porte, pagoda e padiglione restano illuminati fino alle 23:00 circa, e le saracinesche dipinte di Nakamise si vedono solo a negozi chiusi.
+Il piano migliore divide la visita in due. Vieni la mattina per il tempio e il cibo, vai altrove e torna con il buio. Porte, pagoda e padiglione restano illuminati fino alle 23:00 circa, e le saracinesche dipinte di Nakamise si vedono solo a negozi chiusi.
 
 | La tua situazione | Prevedi | Comincia da |
 |---|---|---|
