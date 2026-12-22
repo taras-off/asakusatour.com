@@ -34,3 +34,12 @@
 
 ## Scheduled articles (from 4 Jan 2027)
 - Queue: `editorial/topic-queue.md`. One article about every 2.5 weeks (Mondays, gaps of 14 and 21 days), written to the Master Editorial Brief, localized into every language that has a folder in `content/`, published straight to `main`.
+
+## 22 Dec 2026: FR, DE and IT launched
+
+- All 8 articles in French (vous), German (Sie) and Italian (tu), written from the EN masters by the localization brief (Google Doc 1GRJAHvtW8fJd5Cj8w_TjuSh8XdFw0nsrMy03pP0tp-s). Korean stays off until the owner says so.
+- A new article now needs `content/{en,fr,de,it,ru}/NN-slug.md`, a `PLACE` entry and a `GUIDE_NOTE`/`MENU_EXTRA`-style string for each language.
+- Before publishing: `python3 fr_nbsp.py` (French spaces), `python3 tools/check_l10n.py fr de it` (same H2, tables, links and numbers as EN; "00" and rounded dates are expected differences), then build and `tools/qa.py`.
+- Terms. FR: hall principal, sanctuaire d’Asakusa, étape, goshuin/sceau. DE: Haupthalle, Asakusa-Schrein, Station, Orakel. IT: padiglione principale, santuario di Asakusa, tappa, predizione.
+- The Osaka guide exists only in EN, FR and RU, so DE and IT show the Kyoto card alone.
+- The Bókun form preselects English in every language: the hint and toast tell the buyer to choose « Français », „Deutsch“, «Italiano».
