@@ -31,3 +31,6 @@
 - Edo Taito Traditional Crafts Center: free, 10:00-18:00, closed 2nd/4th Tue (gotokyo, rurubu). Asahi Sky Room: 22F, 10:00-22:00, no reservations, draught beer about 800 yen (Hot Pepper, asakusakanko). Shin-Nakamise: roofed, 380 m. SPACIA X No.1 leaves Asakusa 7:50, about 1 h 50 min to Nikko (tobu.co.jp).
 - Tori-no-ichi 2027 (2, 14, 26 Nov) is computed from the 12-day cycle, not from the shrine: confirm in autumn 2027. Sunset table: astral, Tokyo, 15th of each month.
 - Maps in 04 are Google Maps directions between public landmarks, not the guide route.
+
+## Scheduled articles (from 4 Jan 2027)
+- Queue: `editorial/topic-queue.md`. One article about every 2.5 weeks (Mondays, gaps of 14 and 21 days), written to the Master Editorial Brief, localized into every language that has a folder in `content/`, published straight to `main`.
