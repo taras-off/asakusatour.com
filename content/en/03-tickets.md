@@ -182,7 +182,7 @@ The Sky Room is a small bar in the Asahi building across the bridge. It closes o
 - **Arriving at 17:30 for the Main Hall.** The grounds are open, but the hall is not.
 - **Planning a visit to the Denboin garden.** Old guidebooks mention it, but it is normally closed.
 - **Buying a "ticket" for a free temple.** Read what is included.
-- **Going up the Skytree in cloud.** From the deck you see white. Look at the sky first and buy online that morning.
+- **Going up the Skytree in cloud.** From the deck you see white. For an ordinary hour, look at the sky first and buy online that morning. Only sunset needs booking a few days ahead, so check the forecast.
 - **Holding up a ¥5,000 note at the fortune drawers.** They take coins, and there is no cashier.
 
 ---
