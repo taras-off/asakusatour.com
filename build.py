@@ -9,7 +9,7 @@ Only languages present in content/ are published; the switcher, hreflang and sit
 Product: [text](#audio) -> tokyot1 (Senso-ji & Asakusa), Bokun experience 927064, sold through the site's own channel.
 Cross-sell: Kyoto Fushimi Inari (kyotot1: EN FR DE IT RU) and Osaka (osakat1: EN FR RU). A missing language gets no card.
 """
-import re, os, json, glob, html, datetime
+import re, os, json, glob, html, datetime, sys
 import markdown
 from PIL import Image
 
@@ -617,3 +617,6 @@ def main():
 
 if __name__ == '__main__':
     main()
+    sys.path.insert(0, os.path.join(ROOT, 'tools'))
+    import bokun_links                 # links to our other guides open the Bókun window (22 Dec 2026)
+    bokun_links.run(PUB)
