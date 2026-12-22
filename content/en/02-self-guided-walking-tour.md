@@ -1,0 +1,146 @@
+---
+slug: asakusa-self-guided-walking-tour
+seo_title: "Asakusa Self-Guided Walking Tour & Audio Guide"
+meta: "A self-guided walking tour of Asakusa and Senso-ji: 32 stops from Kaminarimon to the Sumida River, offline GPS map, 1.5 hours of audio, €9.99."
+h1: "Asakusa Self-Guided Walking Tour: Senso-ji at Your Own Pace"
+primary_keyword: "asakusa self guided walking tour"
+---
+
+# Asakusa Self-Guided Walking Tour: Senso-ji at Your Own Pace
+
+**Quick answer:** Our Asakusa self-guided walking tour is an audio guide in the TouringBee app: 32 stops from the Tourist Information Center opposite Kaminarimon, through Senso-ji and the old streets behind it, to the Sumida riverside. It has about 1.5 hours of audio and an offline GPS map, and costs €9.99 with a year of access. The whole route is outdoors and free, so you need no ticket.
+
+Asakusa has signs, but they tell you what a thing is called. They rarely tell you why it is there. Why a gate to a Buddhist temple is guarded by the gods of weather. Why people pull smoke over their heads. Why a raccoon dog has its own shrine two minutes from the Main Hall.
+
+That is what the [Asakusa audio walk](#audio) is for. You open it at the start, follow the offline map and play each story when you reach the spot. You decide how long you stay, where you eat and whether you come at 7:00 or after dark.
+
+---
+
+## What the audio walk is
+
+| | |
+|---|---|
+| **Format** | Self-guided audio tour in the TouringBee app (iOS and Android) |
+| **Stops** | 32 |
+| **Start** | Asakusa Culture Tourist Information Center, opposite Kaminarimon |
+| **Finish** | The Sumida riverside, with the Skytree across the water |
+| **Audio** | About 1.5 hours; the walk itself takes longer with stops |
+| **Map** | Offline GPS map with the route |
+| **Languages** | English, French, German, Italian, Russian, Korean |
+| **Price** | €9.99, one year of access, no subscription |
+| **Not included** | Hanayashiki and Skytree tickets, food, offerings |
+
+The 1.5 hours are the length of the recordings, not a promise that you will see everything in 90 minutes. With photos, a snack and a look inside the Main Hall, plan three hours. Add lunch and it is half a day.
+
+---
+
+## Where the walk goes
+
+The route has three parts, and each has its own mood.
+
+- **The approach.** From the Information Center through Kaminarimon and up Nakamise, with the story of how a shopping street came to stand on temple land.
+- **The temple.** The gates, the pagoda, the incense, the fountain, the Main Hall and the smaller halls that most groups walk past.
+- **The back streets.** The old amusement quarter: theatres, bars, geisha, a ninja on a roof and a shrine to raccoon dogs. Then the river.
+
+We don't print the full list of stops here, because finding them is part of the walk. In the app you see all of them on the map before you start, so you can plan your breaks.
+
+---
+
+## A taste of the stories
+
+The recordings answer questions like these:
+
+- Which buildings here are really old, and which only look it?
+- How do you make an offering properly, and where can you hear the temple bell?
+- How do wooden pagodas and steel towers survive earthquakes?
+- What should you eat here, and which souvenirs mean something?
+- What does a geisha's evening actually consist of?
+
+You can hear about a minute of the guide with the "Listen to Demo" button above.
+
+---
+
+## How it works
+
+1. **Buy the guide.** One payment of €9.99. The activation email usually arrives within a few minutes.
+2. **Download it on Wi-Fi.** Install the TouringBee app and load the Asakusa tour at your hotel. After that you need no mobile data.
+3. **Go to the start.** The Tourist Information Center is one minute from the Ginza Line station and faces Kaminarimon.
+4. **Play the stories yourself.** The map shows where you are and where the next stop is. You press play when you are standing there.
+5. **Pause whenever you like.** Stop for lunch or finish the walk after dark. Access lasts a year.
+
+Offline matters here more than you might expect. During the big festivals visitors report that the mobile network slows to a crawl in the crowd.
+
+---
+
+## When to start the walk
+
+| Start | What you get | What you miss |
+|---|---|---|
+| **About 7:00** | Space, soft light, painted shutters on Nakamise | Shops and street food |
+| **About 9:00** | The free terrace with few people, shops opening as you walk | The empty temple |
+| **About 16:00** | The Main Hall before it closes, then the lights | Some shops close by 18:00–19:00 |
+
+If you have one chance, we suggest 9:00. You start on the terrace, look at the whole route from above, reach the temple before the thickest crowd and come to the back streets in time for lunch.
+
+---
+
+## Who it is for
+
+- **Independent travellers** who want the background without joining a group.
+- **Families.** The stops are short, and children tend to like the ninja, the sandals and the amusement park.
+- **Early risers and night walkers.** Group tours rarely run at 7:00 or 21:00.
+- **Anyone who prefers French, German, Italian, Russian or Korean**, because most live tours here are in English.
+
+If you want to ask questions as you go, or have someone order food for you, take a live guide. Our page on [guided and self-guided tours of Asakusa](/asakusa-guided-vs-self-guided-tour/) explains when that is worth it.
+
+---
+
+## Practical tips
+
+- **Bring headphones.** One earbud is enough; keep the other ear for the street.
+- **Charge your phone.** GPS, audio and photos drain it. The Information Center has sockets.
+- **Carry coins.** You will want them for the offering, the fortune and the snacks.
+- **Do the temple before 17:00** if you want to go inside the Main Hall.
+- **Keep the river for the end.** There are benches, and the Skytree lights up after sunset.
+
+---
+
+## Common mistakes
+
+- **Downloading in the street.** Do it on Wi-Fi beforehand.
+- **Skipping the second half.** The temple is famous, but the streets behind it are where you will be glad of an explanation.
+- **Treating 1.5 hours as the length of the visit.** It is the audio.
+
+---
+
+## FAQ
+
+**How long is the Asakusa self-guided walking tour?**
+About 1.5 hours of audio across 32 stops. With photos, food and the Main Hall, most people should allow around three hours.
+
+**Where does it start and finish?**
+It starts at the Asakusa Culture Tourist Information Center opposite Kaminarimon and finishes on the Sumida riverside.
+
+**Do I need any tickets?**
+No. The route is outdoors and Senso-ji is free. You pay only if you decide to go into Hanayashiki or up the Skytree.
+
+**Does it work without internet?**
+Yes. Once the tour is downloaded, the map, GPS and audio work offline.
+
+**Which languages are available?**
+English, French, German, Italian, Russian and Korean.
+
+**Can I do the walk in the evening?**
+Yes. The grounds are open all night and lit until about 23:00. The Main Hall closes at 17:00.
+
+**Can I split it over two days?**
+Yes. You have a year of access and can continue from any stop.
+
+---
+
+## Continue exploring
+
+- [The complete guide to Asakusa and Senso-ji](/)
+- [Senso-ji tickets and opening hours](/senso-ji-temple-tickets-opening-hours/)
+- [What to see in Asakusa](/things-to-see-in-asakusa/)
+- [Best time to visit Asakusa](/best-time-to-visit-asakusa/)
