@@ -370,7 +370,7 @@ def head(lang, slug, title, desc, jsonld, langs_avail, og_type='article', noinde
 <style>{CSS}</style>
 <script type="application/ld+json">{jsonld}</script>
 </head>
-<body><script>window.zaraz&&zaraz.set&&zaraz.set('__zarazConsentLanguage','{lang}',{{scope:'persist'}});</script>
+<body><script>try{{localStorage.setItem('_zaraz___zarazConsentLanguage','"{lang}"')}}catch(e){{}}</script>
 '''
 
 def jsonld(lang, slug, title, desc, h1, faq, crumbs, is_pillar):
@@ -546,7 +546,7 @@ def legal_pages():
             lp = {l: ('' if l == 'en' else '/' + l) + '/' + fn[:-5] for l in LANGS}
             out = f'''<!DOCTYPE html><html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{html.escape(page["title"])} | {SITE_NAME}</title><meta name="description" content="{html.escape(page["title"])}"><link rel="canonical" href="{url}">
-<link rel="icon" href="/favicon.ico" sizes="any"><style>{CSS}</style></head><body><script>window.zaraz&&zaraz.set&&zaraz.set('__zarazConsentLanguage','{lang}',{{scope:'persist'}});</script>
+<link rel="icon" href="/favicon.ico" sizes="any"><style>{CSS}</style></head><body><script>try{{localStorage.setItem('_zaraz___zarazConsentLanguage','"{lang}"')}}catch(e){{}}</script>
 {header(lang, "", MENU[lang], lp)}<main id="main"><div class="arthero"><div class="wrap"><h1>{html.escape(page["title"])}</h1></div></div><div class="wrap prose">{page["html"]}</div></main>{footer(lang)}</body></html>'''
             write(f'{pre}/{fn}', out)
 
@@ -594,7 +594,7 @@ def main():
     t = T['en']
     for l in LANGS:
         tl = T[l]; root = path_for(l, '')
-        write(('/404.html' if l == 'en' else f'/{l}/404.html'), f'''<!DOCTYPE html><html lang="{l}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{tl["nf_title"]}</title><meta name="robots" content="noindex"><style>{CSS}</style></head><body><script>window.zaraz&&zaraz.set&&zaraz.set('__zarazConsentLanguage','{l}',{{scope:'persist'}});</script>{header(l, "", MENU[l])}<main id="main"><div class="wrap prose"><h1>{tl["nf_title"]}</h1><p>{tl["nf_p"]} <a href="{root}">{SITE_NAME}</a></p></div></main>{footer(l)}</body></html>''')
+        write(('/404.html' if l == 'en' else f'/{l}/404.html'), f'''<!DOCTYPE html><html lang="{l}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{tl["nf_title"]}</title><meta name="robots" content="noindex"><style>{CSS}</style></head><body><script>try{{localStorage.setItem('_zaraz___zarazConsentLanguage','"{l}"')}}catch(e){{}}</script>{header(l, "", MENU[l])}<main id="main"><div class="wrap prose"><h1>{tl["nf_title"]}</h1><p>{tl["nf_p"]} <a href="{root}">{SITE_NAME}</a></p></div></main>{footer(l)}</body></html>''')
     # sitemap
     urls = []
     for lang, arts in arts_by_lang.items():

@@ -13,5 +13,5 @@
 - Live: https://asakusatour.com (EN) and /ru/. Cloudflare Worker `asakusatour-com` deploys `public/` on every push to `main`.
 - www -> root 301 (redirect rule), Always Use HTTPS on.
 - Zaraz: GA4, TB click events and the consent banner, config adapted from dubrovnikwalk.com.
-- The consent-language script must sit at the start of `<body>`: Cloudflare injects the Zaraz stub just before `</head>`, so a script in `<head>` runs too early and the banner stays in English.
+- Consent-banner language: Zaraz reads `_zaraz_*` keys from localStorage on DOMContentLoaded, before it runs queued `zaraz.set` calls. So the page writes `_zaraz___zarazConsentLanguage` directly; with `zaraz.set` the first visit shows the banner in English.
 - Korean is on hold. FR, DE and IT follow after the EN/RU review.
