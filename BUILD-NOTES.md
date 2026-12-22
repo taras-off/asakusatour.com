@@ -8,3 +8,10 @@
 - Facts checked 22 Dec 2026: senso-ji.jp (hours, history, events, access), en.hanayashiki.net/fee, en.tokyo-skytree.jp/ticket, keisei.co.jp (Narita ¥1,290 / ¥1,276 IC), tokyotouristinfo.com (terrace 9–22). From secondary sources: lights until ~23:00, Nakamise shop hours, Haneda fare, Sanja Matsuri 2027 (14–16 May, confirm on asakusajinja.jp). Annual re-check: Dec 2027.
 - Traveller experience comes from the Asakusa knowledge base (notes on 26 videos) and is worded as other travellers' experience, never as "we". The guide script is not reproduced.
 - Photos: guide IMG folder and tokyot1/kyotot1/osakat1 promo photos. Not used: p27 (CC BY-SA), promo_2.
+
+## Deployment (Dec 2026)
+- Live: https://asakusatour.com (EN) and /ru/. Cloudflare Worker `asakusatour-com` deploys `public/` on every push to `main`.
+- www -> root 301 (redirect rule), Always Use HTTPS on.
+- Zaraz: GA4, TB click events and the consent banner, config adapted from dubrovnikwalk.com.
+- The consent-language script must sit at the start of `<body>`: Cloudflare injects the Zaraz stub just before `</head>`, so a script in `<head>` runs too early and the banner stays in English.
+- Korean is on hold. FR, DE and IT follow after the EN/RU review.
